@@ -1,4 +1,3 @@
-# data-engineering-lab
 # Data Engineering Lab
 
 データエンジニアリングの実践学習用リポジトリ。
