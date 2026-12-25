@@ -1,0 +1,5 @@
+student_code,lecture_code,attendance_date,status
+S001,L001,2027-01-05,present
+S002,L001,2027-01-05,absent
+S001,L002,2027-01-05,present
+S002,L002,2027-01-05,present
