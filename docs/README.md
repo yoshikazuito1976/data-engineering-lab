@@ -90,7 +90,10 @@ docker compose exec -T db psql \
 
 ## Learning Log
 
-- [Day 01: PostgreSQL Environment Setup](docs/todos/TODO_01.md)
+- [Lesson 01: 環境構築](todos/TODO_01.md)
+- [Lesson 02: PythonとDB連携](lessons/LESSON_02.md)
+- [Lesson 03: データモデリング](lessons/LESSON_03.md)
+- [Lesson 03: 振り返り](reflections/REFLECTION_03.md)
 
 ## Data Policy
 
